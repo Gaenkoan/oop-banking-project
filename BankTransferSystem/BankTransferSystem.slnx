@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TransferService/TransferService.csproj" />
+  <Project Path="UserService/UserService.csproj" />
+</Solution>
